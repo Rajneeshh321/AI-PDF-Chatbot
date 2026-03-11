@@ -1,0 +1,20 @@
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0          # The async web framework powering our API
+uvicorn[standard]==0.30.1 # ASGI server to run FastAPI
+python-multipart==0.0.9   # Required for file uploads in FastAPI
+
+# ── PDF Processing ─────────────────────────────────────────────────────────────
+pdfplumber==0.11.0        # Reliable PDF text extraction
+
+# ── Vector Database ────────────────────────────────────────────────────────────
+faiss-cpu==1.8.0          # Facebook AI Similarity Search (CPU build)
+
+# ── Embeddings + LLM ──────────────────────────────────────────────────────────
+openai==1.35.3            # OpenAI Python SDK (embeddings + chat completions)
+
+# ── Numerics ──────────────────────────────────────────────────────────────────
+numpy==1.26.4             # Array math used by FAISS
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1      # Load .env file for OPENAI_API_KEY
+pydantic==2.7.4           # Data validation (used by FastAPI request/response models)
